@@ -8,7 +8,7 @@ function a() {
 function plugin(): Plugin {
   return {
     name: "rolldown-plugin",
-    transform() {
+    async transform() {
       a();
     },
   };
